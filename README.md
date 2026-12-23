@@ -20,3 +20,5 @@ The initial investigation was carried out on 12 December 2026. AI-assisted valid
 - [6dF Galaxy Survey — NASA HEASARC](https://heasarc.gsfc.nasa.gov/w3browse/all/sixdfgs.html)
 
 These direct links are provided for readers whose GitHub PDF preview does not activate embedded hyperlinks. Alternatively, download the PDF and open it in a dedicated PDF viewer.
+
+**Technical note for reviewers:** Blue text within the PDF indicates hyperlinks to references or supporting research materials. These hyperlinks may not be active in GitHub's built-in PDF viewer. To access them, please download the PDF and open it in a dedicated PDF viewer. Alternatively, the research archive containing the input data, Python code, figures and supporting documentation is directly accessible through the Google Drive link provided above. No Google account or access request is required.
